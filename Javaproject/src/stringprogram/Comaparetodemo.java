@@ -1,0 +1,17 @@
+package stringprogram;
+//demo for CompareTo method
+
+public class Comaparetodemo {
+public static void main(String[] args) {
+     String s1="rohan";
+     String s2="rohan";
+     String s3="sushma";
+     
+     System.out.println(s1.compareTo(s2));
+     System.out.println(s1.compareTo(s3));
+     System.out.println(s3.compareTo(s1));
+}
+}
+
+
+
