@@ -1,4 +1,4 @@
-package stringprogram;
+package com.tnsif.stringprogram;
 //demo for equals method
 public class Equalsdemo {
      public static void main(String[] args) {

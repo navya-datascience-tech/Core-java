@@ -1,4 +1,4 @@
-package stringprogram;
+package com.tnsif.stringprogram;
 //demo for string buffer 
 public class StringBufferdemo {
      public static void main(String[] args) {

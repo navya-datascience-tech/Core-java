@@ -1,4 +1,4 @@
-package stringprogram;
+package com.tnsif.stringprogram;
 //demo for equal ignore case
 public class Ignorecase {
      public static void main(String[] args) {

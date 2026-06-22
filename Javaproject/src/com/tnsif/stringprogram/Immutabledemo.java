@@ -1,4 +1,4 @@
-package stringprogram;
+package com.tnsif.stringprogram;
 //demo for immutable
 public class Immutabledemo {
 public static void main(String[] args) {

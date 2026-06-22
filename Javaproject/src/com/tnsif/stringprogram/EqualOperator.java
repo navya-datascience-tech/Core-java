@@ -1,4 +1,4 @@
-package stringprogram;
+package com.tnsif.stringprogram;
 //demo for == operator
 public class EqualOperator {
      public static void main(String[] args) {

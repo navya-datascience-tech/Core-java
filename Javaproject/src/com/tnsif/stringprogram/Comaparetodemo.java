@@ -1,4 +1,4 @@
-package stringprogram;
+package com.tnsif.stringprogram;
 //demo for CompareTo method
 
 public class Comaparetodemo {
